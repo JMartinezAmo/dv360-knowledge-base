@@ -1,0 +1,212 @@
+# Registry de fuentes DV360 — catálogo de fuentes para verificación en vivo.
+# Lista, por orden de autoridad, qué fuente responde cada tipo de pregunta y su URL.
+# cadencia: weekly | monthly | on_demand
+# metodo: rss | http | scrape | manual
+# confianza: alta | media-alta | media
+
+tier1:
+  - id: help-center
+    nombre: DV360 Help Center
+    url: https://support.google.com/displayvideo
+    tipo: doc_oficial
+    foco: [operativa, campañas, targeting, inventory, reporting]
+    cadencia: on_demand
+    metodo: http
+    confianza: alta
+  - id: announcements
+    nombre: DV360 Help Center — Announcements
+    url: https://support.google.com/displayvideo/announcements/9210754
+    tipo: changelog_producto
+    foco: [deprecaciones, lanzamientos, cambios_targeting, fechas_estimadas]
+    cadencia: weekly
+    metodo: scrape          # sin RSS nativo; contenido server-rendered
+    notas: "La página más crítica del sistema para deprecaciones y lanzamientos."
+    confianza: alta
+  - id: api-release-notes
+    nombre: DV360 API Release Notes
+    url: https://developers.google.com/display-video/api/release-notes
+    tipo: changelog_tecnico
+    foco: [api_v4, sdf_versions, deprecaciones, campos]
+    cadencia: monthly
+    metodo: http
+    confianza: alta
+  - id: api-docs
+    nombre: DV360 API Docs
+    url: https://developers.google.com/display-video/api
+    tipo: doc_tecnica
+    foco: [api_rest, oauth, guias]
+    cadencia: on_demand
+    metodo: http
+    confianza: alta
+  - id: sdf-format
+    nombre: SDF Format Documentation
+    url: https://developers.google.com/display-video/api/structured-data-file/format
+    tipo: doc_tecnica
+    foco: [sdf_schema, versiones, qa_format]
+    cadencia: on_demand
+    metodo: http
+    confianza: alta
+  - id: ads-dev-blog
+    nombre: Google Ads Developer Blog
+    url: https://ads-developers.googleblog.com
+    rss: https://feeds.feedburner.com/blogspot/Xqnd
+    tipo: blog_oficial_tecnico
+    foco: [api_updates, discord, developer_workflow]
+    cadencia: weekly
+    metodo: rss
+    notas: "Filtrar: mezcla DV360 con Google Ads."
+    confianza: alta
+  - id: gmp-blog
+    nombre: GMP Blog
+    url: https://blog.google/products/marketingplatform/360/
+    tipo: blog_oficial_producto
+    foco: [features_estrategicas, ctv, youtube, demand_gen, gemini]
+    cadencia: monthly
+    metodo: http
+    confianza: alta
+  - id: bulk-tools
+    nombre: DV360 Bulk Tools Docs
+    url: https://developers.google.com/display-video/bulk-tools
+    tipo: doc_tecnica
+    foco: [sdf, bulk, eleccion_herramienta]
+    cadencia: on_demand
+    metodo: http
+    confianza: alta
+  - id: gmp-academy
+    nombre: Google Marketing Platform Academy
+    url: https://marketingplatformacademy.withgoogle.com
+    tipo: training_oficial
+    foco: [cursos, webinars]
+    cadencia: on_demand
+    metodo: http
+    confianza: alta
+  - id: skillshop
+    nombre: Skillshop DV360
+    url: https://skillshop.withgoogle.com
+    tipo: certificacion
+    foco: [baseline, cobertura_oficial]
+    cadencia: on_demand
+    metodo: http
+    confianza: media-alta
+
+tier2:
+  - id: adswerve
+    nombre: Adswerve Blog
+    url: https://adswerve.com/blog/
+    tipo: blog_partner
+    foco: [ctv, youtube, pmp_pg, troubleshooting, brand_safety]
+    cadencia: monthly
+    metodo: scrape
+    notas: "Interés comercial como reseller; filtrar posts superficiales."
+    confianza: alta
+  - id: napkyn
+    nombre: Napkyn Blog
+    url: https://napkyn.com/blog/
+    tipo: blog_especialista
+    foco: [youtube_tv, instant_reserve, ctv]
+    cadencia: on_demand
+    metodo: scrape
+    confianza: alta
+  - id: choreograph
+    nombre: Choreograph Resource Hub
+    url: https://choreograph.com/resource/
+    tipo: blog_consultora
+    foco: [gmp_unification, ctv, 1p_data, gemini]
+    cadencia: monthly
+    metodo: scrape
+    confianza: alta
+  - id: ppc-land
+    nombre: PPC Land
+    url: https://ppc.land
+    tipo: newsletter_independiente
+    foco: [api, sdf, politicas, exchanges]
+    cadencia: weekly
+    metodo: scrape
+    notas: "Alta densidad de señal; no exclusivo DV360. Tiene newsletter."
+    confianza: alta
+  - id: adexchanger
+    nombre: AdExchanger — tag DV360
+    url: https://www.adexchanger.com/tag/dv360/
+    tipo: periodismo_adtech
+    foco: [mercado, competencia, estrategia_google]
+    cadencia: monthly
+    metodo: scrape          # paywall parcial; solo síntesis, nunca texto íntegro
+    confianza: alta
+  - id: programaticaly
+    nombre: Programaticaly
+    url: https://programaticaly.com
+    tipo: newsletter_es
+    foco: [estrategia, comparativas_dsp, ctv, es]
+    cadencia: monthly
+    metodo: scrape
+    notas: "Parte tras paywall de suscriptor: solo síntesis + referencia."
+    confianza: alta
+  - id: gms-github
+    nombre: Google Marketing Solutions GitHub
+    url: https://github.com/google-marketing-solutions
+    tipo: repo_oficial
+    foco: [argon, starthinker, apps_script, bulkdozer]
+    cadencia: on_demand
+    metodo: http             # API GitHub disponible
+    confianza: alta
+  - id: transparency-center
+    nombre: Google Transparency Center — DV360 Policies
+    url: https://transparency.google/intl/en_us/our-policies/product-terms/display-and-video-360
+    tipo: politicas
+    foco: [compliance, brand_safety, politica_contenidos]
+    cadencia: on_demand
+    metodo: http
+    confianza: alta
+  - id: r-adops
+    nombre: r/adops
+    url: https://reddit.com/r/adops/
+    tipo: comunidad
+    foco: [troubleshooting_real, comunidades, validacion]
+    cadencia: on_demand
+    metodo: manual           # comunidad; consultar hilos concretos vía API oficial
+    notas: "Señal/ruido baja: buscar hilos específicos, no monitorizar."
+    confianza: media
+
+tier3:
+  - id: xpon
+    nombre: XPON Guides
+    url: https://xpon.ai/resources/
+    uso: onboarding, overview tipos de compra
+    metodo: scrape
+    confianza: media
+  - id: supermetrics-docs
+    nombre: Supermetrics Docs
+    url: https://docs.supermetrics.com
+    uso: troubleshooting reporting externo, quotas
+    metodo: http
+    confianza: media
+  - id: api-troubleshooting
+    nombre: DV360 API Troubleshooting (oficial)
+    url: https://developers.google.com/display-video/api/support/troubleshooting
+    uso: errores API, OAuth
+    metodo: http
+    confianza: alta
+  - id: beeler-slack
+    nombre: Beeler Tech Community (Slack)
+    url: null
+    uso: señal táctica off-record; comunidad buy-side
+    metodo: manual
+    confianza: media-alta
+  - id: iab-europe
+    nombre: IAB Europe
+    url: https://iabeurope.eu
+    uso: regulación europea, GDPR, DSA
+    metodo: http
+    confianza: alta
+  - id: starthinker
+    nombre: StarThinker
+    url: https://google.github.io/starthinker/
+    uso: bulk editing via BigQuery+Sheets
+    metodo: http
+    confianza: alta
+  - id: programmatic-io
+    nombre: AdExchanger Events (Programmatic I/O)
+    url: https://www.adexchanger.com
+    uso: inteligencia de mercado anual
+    metodo: manual
+    confianza: media-alta

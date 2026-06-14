@@ -1,0 +1,16 @@
+{
+  "name": "dv360-knowledge-base",
+  "owner": {
+    "name": "Oniad"
+  },
+  "plugins": [
+    {
+      "name": "dv360-pros",
+      "source": "./plugins/dv360-pros",
+      "description": "Experto en DV360 con knowledge base verificada y citada para el equipo de adops de Oniad.",
+      "version": "0.1.0",
+      "author": { "name": "Oniad — Javier" },
+      "keywords": ["dv360", "display-video-360", "adops", "programmatic", "oniad"]
+    }
+  ]
+}
